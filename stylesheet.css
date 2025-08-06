@@ -1,0 +1,118 @@
+
+
+.left-panel{
+    font-family: 'Bebas Neue', sans-serif;
+    flex:1;
+    background-image: url('/img/photo-1585202900225-6d3ac20a6962.avif');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+
+}
+.info-panel{
+    font-weight: 600;
+    padding-bottom: 40px;
+    font-size: 20px;
+    
+}
+.logo{
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    gap:10px;
+    justify-content: center;
+    width:100%;
+    
+}
+.container{
+    display: flex;
+    height:100vh;
+}
+
+.logo img{
+    height: 60px;
+}
+
+.logo h1{
+    color: white;
+    font-size: 60px;
+}
+
+.right-panel{
+    flex: 1;
+    background-color: #f9fafb; /* very light gray */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: 'Montserrat', sans-serif
+}
+
+form{
+    background-color: white;
+    padding:30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+
+.form-row{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction: column;
+    flex:1;
+}
+
+label{
+    font-size:12px;
+    letter-spacing:1px;
+    color:gray;
+    margin-bottom:5px;
+}
+
+input{
+    padding:10px;
+    border:1px solid #E5e7eb;
+    border-radius: 5px;
+}
+
+input:focus{
+    border-color:blue;
+    box-shadow: 0 0 5px rgba(0,0,255,0.2);
+    outline: none;
+}
+
+input:invalid{
+    border-color:red;
+    
+}
+
+button{
+    background-color: #596d48;
+    color:white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size:16px;
+    margin-top: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.login-text{
+    padding:30px;
+    font-size: 14px;
+}
+.login-text a {
+  color: #596D48;
+  text-decoration: none;
+  font-weight: bold;
+}

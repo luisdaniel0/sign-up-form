@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Sign Up Form</title>
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="logo">
+                <img src="./img/odin-lined.png" alt="Odin Logo">
+                <h1>ODIN</h1>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="info-panel">This is not a real online service! You know you need something like this in your life to help you realize your deepest
+                dreams. Sign up <em>now</em> to get started. 
+                <br>
+                <br>
+                You know you want to.
+            </div>
+            <form action="example.com/PATH" method="post">
+                <h2>Let's do this!</h2>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="first_name">FIRST NAME</label>
+                        <input type="text" id="first_name" name="first_name">
+                    </div>
+                    <div class="input-group">
+                        <label for="last_name">LAST NAME</label>
+                        <input type="text" id="last_name" name="last_name">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="user_email">EMAIL</label>
+                        <input type="email" id="user_email" name="email" placeholder="youremail@example.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="phone_number">PHONE NUMBER</label>
+                        <input type="number" id="phone_number" name="phone_number">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="user_password">PASSWORD</label>
+                        <input type="password" id="user_password" name="password" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="confirm_password">CONFIRM PASSWORD</label>
+                        <input type="password" id="confirm_password" name="confirm-password" required>
+                    </div>
+                </div>
+                <button tyoe="submit">Create Account</button>
+            </form>
+            <div class="login-text">
+                Already have an account? <a>Log in</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
